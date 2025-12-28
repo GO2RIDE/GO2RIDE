@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ],
+  "name": "GO2RIDE Morocco",
+  "description": ""
+}
